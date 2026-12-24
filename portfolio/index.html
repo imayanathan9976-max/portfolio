@@ -1,0 +1,1789 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IMAYANATHAN T — AI &amp; Data Science Student Portfolio</title>
+  <meta name="description" content="Personal portfolio of IMAYANATHAN T, Final Year Artificial Intelligence and Data Science student at THE KAVERY ENGINEERING COLLEGE.">
+  <meta name="author" content="IMAYANATHAN T">
+  <meta name="theme-color" content="#030407">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- ===================== FUTURISTIC DIGITAL TWIN 3D ENVIRONMENT ===================== -->
+  <div class="cyber-grid-bg dt-world" id="dt-world" aria-hidden="true">
+    <!-- Aurora Flow (Electric Cobalt Blue + Acid Lime) -->
+    <div class="dt-aurora">
+      <span class="dt-aurora-band dt-aurora-one"></span>
+      <span class="dt-aurora-band dt-aurora-two"></span>
+      <span class="dt-aurora-band dt-aurora-three"></span>
+    </div>
+
+    <!-- Volumetric Light Beams -->
+    <div class="dt-beams">
+      <span class="dt-beam dt-beam-1"></span>
+      <span class="dt-beam dt-beam-2"></span>
+      <span class="dt-beam dt-beam-3"></span>
+    </div>
+
+    <!-- Moving Digital Grid, Horizon Vanishing Glow & Infinite 3D Perspective Floor -->
+    <div class="cyber-grid-plane"></div>
+    <div class="dt-horizon-glow" aria-hidden="true"></div>
+    <div class="cyber-grid-perspective"></div>
+
+    <!-- 3D Digital Twin Globe, Neural Network, Z-Depth Particles & Neon Circuit Canvas -->
+    <canvas class="digital-world-canvas" id="digital-world-canvas"></canvas>
+
+    <!-- Infinite Energy Waves (mathematically seamless 2880px loops) -->
+    <div class="dt-energy-waves">
+      <svg class="dt-energy-svg dt-energy-1" viewBox="0 0 2880 180" preserveAspectRatio="none">
+        <path d="M0,92 C240,22 480,162 720,92 C960,22 1200,162 1440,92 C1680,22 1920,162 2160,92 C2400,22 2640,162 2880,92"></path>
+      </svg>
+      <svg class="dt-energy-svg dt-energy-2" viewBox="0 0 2880 180" preserveAspectRatio="none">
+        <path d="M0,118 C240,168 480,48 720,118 C960,168 1200,48 1440,118 C1680,168 1920,48 2160,118 C2400,168 2640,48 2880,118"></path>
+      </svg>
+    </div>
+
+    <!-- Floating Glassmorphism 3D Background Objects -->
+    <div class="dt-glass-panels">
+      <span class="dt-glass-panel dt-gp-1"></span>
+      <span class="dt-glass-panel dt-gp-2"></span>
+      <span class="dt-glass-panel dt-gp-3"></span>
+      <span class="dt-glass-panel dt-gp-4"></span>
+
+      <!-- Floating Transparent 3D Glass Cubes -->
+      <div class="dt-glass-cube dt-glass-cube-1">
+        <span class="dt-cube-face dcf-front"></span>
+        <span class="dt-cube-face dcf-back"></span>
+        <span class="dt-cube-face dcf-left"></span>
+        <span class="dt-cube-face dcf-right"></span>
+        <span class="dt-cube-face dcf-top"></span>
+        <span class="dt-cube-face dcf-bottom"></span>
+      </div>
+      <div class="dt-glass-cube dt-glass-cube-2">
+        <span class="dt-cube-face dcf-front"></span>
+        <span class="dt-cube-face dcf-back"></span>
+        <span class="dt-cube-face dcf-left"></span>
+        <span class="dt-cube-face dcf-right"></span>
+        <span class="dt-cube-face dcf-top"></span>
+        <span class="dt-cube-face dcf-bottom"></span>
+      </div>
+
+      <!-- Transparent 3D Orbital Rings & Glass Prism -->
+      <span class="dt-glass-ring dt-glass-ring-1"></span>
+      <span class="dt-glass-ring dt-glass-ring-2"></span>
+      <span class="dt-glass-diamond"></span>
+
+      <!-- Floating AI Data Nodes -->
+      <span class="dt-ai-node dt-ai-node-1"></span>
+      <span class="dt-ai-node dt-ai-node-2"></span>
+      <span class="dt-ai-node dt-ai-node-3"></span>
+      <span class="dt-ai-node dt-ai-node-4"></span>
+    </div>
+
+    <!-- Subtle Liquid Chrome Reflective 3D Objects -->
+    <div class="dt-chrome">
+      <span class="dt-chrome-blob dt-cb-1"></span>
+      <span class="dt-chrome-blob dt-cb-2"></span>
+    </div>
+
+    <!-- Sci-Fi HUD Interface (Rotating Rings, Scanner Line & Reticles) -->
+    <div class="dt-hud">
+      <span class="dt-hud-ring dt-hud-ring-outer"></span>
+      <span class="dt-hud-ring dt-hud-ring-inner"></span>
+      <span class="dt-hud-scanline"></span>
+      <span class="dt-hud-corner dt-hc-tl"></span>
+      <span class="dt-hud-corner dt-hc-tr"></span>
+      <span class="dt-hud-corner dt-hc-bl"></span>
+      <span class="dt-hud-corner dt-hc-br"></span>
+    </div>
+
+    <!-- Depth Readability Vignette -->
+    <div class="cyber-grid-vignette"></div>
+  </div>
+
+  <!-- ===================== 1. NAVIGATION BAR ===================== -->
+  <header class="site-header" id="site-header">
+    <div class="container nav-container">
+      <a href="#home" class="brand" aria-label="IMAYANATHAN T — Back to top">
+        <span class="brand-mark" aria-hidden="true">IT</span>
+        <span class="brand-text">IMAYANATHAN T</span>
+      </a>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link is-active">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#education" class="nav-link">Education</a></li>
+          <li><a href="#certifications" class="nav-link">Certifications</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button
+          type="button"
+          class="icon-btn theme-toggle"
+          id="theme-toggle"
+          aria-label="Switch to light mode"
+          aria-pressed="false"
+          title="Toggle dark or light mode"
+        >
+          <svg class="theme-icon icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="theme-icon icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <button
+          type="button"
+          class="icon-btn menu-toggle"
+          id="menu-toggle"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="primary-nav"
+        >
+          <svg class="menu-icon icon-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16"></path>
+          </svg>
+          <svg class="menu-icon icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path d="M6 6l12 12M18 6L6 18"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- ===================== 2. HERO SECTION ===================== -->
+    <section class="hero section" id="home" aria-labelledby="hero-title">
+      <div class="hero-backdrop" aria-hidden="true">
+        <div class="hero-orb hero-orb-one"></div>
+        <div class="hero-orb hero-orb-two"></div>
+        <div class="hero-grid"></div>
+
+        <!-- Premium 3D Neon Energy Waves (3 Depth Layers · Seamless Left-to-Right Loops) -->
+        <div class="hero-energy-waves" id="hero-energy-waves">
+          <!-- Shared Cobalt & Lime Neon Gradients -->
+          <svg class="hero-waves-defs" width="0" height="0" aria-hidden="true" focusable="false">
+            <defs>
+              <linearGradient id="hwGradBlueFill" x1="0%" y1="0%" x2="0%" y2="100%">
+                <stop offset="0%" stop-color="#1558C9" stop-opacity="0.34"></stop>
+                <stop offset="55%" stop-color="#1558C9" stop-opacity="0.1"></stop>
+                <stop offset="100%" stop-color="#030407" stop-opacity="0"></stop>
+              </linearGradient>
+              <linearGradient id="hwGradLimeStroke" x1="0%" y1="0%" x2="100%" y2="0%">
+                <stop offset="0%" stop-color="#1558C9" stop-opacity="0.45"></stop>
+                <stop offset="30%" stop-color="#D4FF24" stop-opacity="0.88"></stop>
+                <stop offset="65%" stop-color="#1558C9" stop-opacity="0.65"></stop>
+                <stop offset="100%" stop-color="#D4FF24" stop-opacity="0.85"></stop>
+              </linearGradient>
+              <linearGradient id="hwGradBlueStroke" x1="0%" y1="0%" x2="100%" y2="0%">
+                <stop offset="0%" stop-color="#1558C9" stop-opacity="0.9"></stop>
+                <stop offset="50%" stop-color="#D4FF24" stop-opacity="0.52"></stop>
+                <stop offset="100%" stop-color="#1558C9" stop-opacity="0.9"></stop>
+              </linearGradient>
+            </defs>
+          </svg>
+
+          <!-- Depth Layer 1: Background Waves (Slow) -->
+          <div class="hw-layer hw-layer-bg">
+            <svg class="hw-ribbon hw-bg-blue" viewBox="0 0 2880 320" preserveAspectRatio="none">
+              <path class="hw-fill-blue" d="M0,180 C240,95 480,265 720,180 C960,95 1200,265 1440,180 C1680,95 1920,265 2160,180 C2400,95 2640,265 2880,180 L2880,320 L0,320 Z"></path>
+              <path class="hw-stroke-soft-blue" d="M0,180 C240,95 480,265 720,180 C960,95 1200,265 1440,180 C1680,95 1920,265 2160,180 C2400,95 2640,265 2880,180"></path>
+            </svg>
+            <svg class="hw-ribbon hw-bg-lime" viewBox="0 0 2880 320" preserveAspectRatio="none">
+              <path class="hw-stroke-soft-lime" d="M0,148 C240,235 480,62 720,148 C960,235 1200,62 1440,148 C1680,235 1920,62 2160,148 C2400,235 2640,62 2880,148"></path>
+            </svg>
+          </div>
+
+          <!-- Depth Layer 2: Middle Waves (Medium Speed) -->
+          <div class="hw-layer hw-layer-mid">
+            <svg class="hw-ribbon hw-mid-blue" viewBox="0 0 2880 320" preserveAspectRatio="none">
+              <path class="hw-stroke-blue" d="M0,196 C180,108 540,284 720,196 C900,108 1260,284 1440,196 C1620,108 1980,284 2160,196 C2340,108 2700,284 2880,196"></path>
+            </svg>
+            <svg class="hw-ribbon hw-mid-lime" viewBox="0 0 2880 320" preserveAspectRatio="none">
+              <path class="hw-stroke-lime" d="M0,214 C240,136 480,282 720,214 C960,136 1200,282 1440,214 C1680,136 1920,282 2160,214 C2400,136 2640,282 2880,214"></path>
+            </svg>
+          </div>
+
+          <!-- Depth Layer 3: Foreground Waves (Faster) -->
+          <div class="hw-layer hw-layer-fg">
+            <svg class="hw-ribbon hw-fg-blue" viewBox="0 0 2880 320" preserveAspectRatio="none">
+              <path class="hw-fill-blue-light" d="M0,238 C240,174 480,296 720,238 C960,174 1200,296 1440,238 C1680,174 1920,296 2160,238 C2400,174 2640,296 2880,238 L2880,320 L0,320 Z"></path>
+              <path class="hw-stroke-hero-blue" d="M0,238 C240,174 480,296 720,238 C960,174 1200,296 1440,238 C1680,174 1920,296 2160,238 C2400,174 2640,296 2880,238"></path>
+            </svg>
+            <svg class="hw-ribbon hw-fg-filament" viewBox="0 0 2880 320" preserveAspectRatio="none">
+              <path class="hw-stroke-filament" d="M0,256 C180,204 540,300 720,256 C900,204 1260,300 1440,256 C1620,204 1980,300 2160,256 C2340,204 2700,300 2880,256"></path>
+            </svg>
+          </div>
+
+          <div class="hero-waves-vignette"></div>
+        </div>
+      </div>
+
+      <div class="container hero-layout">
+        <div class="hero-content">
+          <h1 class="hero-title" id="hero-title" aria-label="Hello, I'm IMAYANATHAN T">
+            <span class="hero-typed-greeting" id="hero-typed-greeting" aria-hidden="true">Hello, I'm </span><span class="hero-typed-name" id="hero-typed-name" aria-hidden="true">IMAYANATHAN T</span><span class="typing-cursor" id="typing-cursor" aria-hidden="true"></span>
+          </h1>
+          <p class="hero-role" id="hero-reveal-role" aria-label="Artificial Intelligence and Data Science">
+            Artificial <span class="role-highlight">Intelligence</span> and <span class="role-highlight">Data Science</span>
+          </p>
+          <p class="hero-summary hero-anim-up hero-anim-delay-1">
+            Passionate about building intelligent solutions through Artificial Intelligence,
+            Machine Learning and Data Science.
+          </p>
+
+          <div class="hero-cta hero-anim-up hero-anim-delay-2">
+            <a href="#projects" class="btn btn-primary">
+              <span>View My Projects</span>
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14M13 6l6 6-6 6"></path>
+              </svg>
+            </a>
+            <a
+              href="assets/resume.pdf"
+              class="btn btn-secondary"
+              download="IMAYANATHAN_T_Resume.pdf"
+              aria-label="Download IMAYANATHAN T Resume PDF"
+            >
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 3v12m0 0l-4-4m4 4l4-4M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"></path>
+              </svg>
+              <span>Download Resume</span>
+            </a>
+          </div>
+
+          <div class="hero-meta">
+            <span class="meta-item">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M22 10L12 5 2 10l10 5 10-5z"></path>
+                <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+              </svg>
+              Final Year Student
+            </span>
+            <span class="meta-divider" aria-hidden="true"></span>
+            <span class="meta-item">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M3 21h18M5 21V7l7-4 7 4v14"></path>
+                <path d="M9 21v-4h6v4"></path>
+              </svg>
+              THE KAVERY ENGINEERING COLLEGE
+            </span>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal" data-delay="1">
+          <div class="portrait-frame">
+            <!-- Rotating Neon Rings & Ambient Aura -->
+            <div class="frame-ring frame-ring-outer" aria-hidden="true"></div>
+            <div class="frame-ring frame-ring-inner" aria-hidden="true"></div>
+            <div class="frame-ring frame-ring-tilt" aria-hidden="true"></div>
+            <div class="hero-orb-aura" aria-hidden="true"></div>
+
+            <!-- Tiny Floating Particles Around the Photo -->
+            <div class="portrait-particles" aria-hidden="true">
+              <span class="portrait-particle pp-1"></span>
+              <span class="portrait-particle pp-2"></span>
+              <span class="portrait-particle pp-3"></span>
+              <span class="portrait-particle pp-4"></span>
+              <span class="portrait-particle pp-5"></span>
+              <span class="portrait-particle pp-6"></span>
+            </div>
+
+            <!-- Interactive 3D Tilt Stage with Layered Transparent Glass Backplate -->
+            <div class="portrait-tilt-stage" id="portrait-tilt-stage">
+              <div class="portrait-glass-backplate" aria-hidden="true"></div>
+              <div class="portrait-glass-frame">
+                <div class="portrait-glass-sheen" aria-hidden="true"></div>
+                <div class="portrait-shell">
+                  <img
+                    src="assets/images/profile.jpg"
+                    alt="IMAYANATHAN T — Artificial Intelligence and Data Science Student"
+                    class="portrait-img"
+                    loading="eager"
+                  >
+                </div>
+              </div>
+            </div>
+
+            <div class="floating-badge floating-badge-top" aria-hidden="true">
+              <span class="badge-dot"></span>
+              <span>AI &amp; Data Science</span>
+            </div>
+            <div class="floating-badge floating-badge-bottom" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="16 18 22 12 16 6"></polyline>
+                <polyline points="8 6 2 12 8 18"></polyline>
+              </svg>
+              <span>ML &amp; Software Dev</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 3. ABOUT ME ===================== -->
+    <section class="section section-alt" id="about" aria-labelledby="about-title">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-kicker">Profile</p>
+          <h2 class="section-title" id="about-title">About Me</h2>
+          <p class="section-subtitle">
+            Turning raw data into intelligent AI systems, interactive analytics dashboards, and scalable cloud-ready workflows.
+          </p>
+        </div>
+
+        <div class="about-layout about-network-stage reveal" id="about-parallax">
+          <div class="about-core about-prose" data-parallax-layer="slow">
+            <p>
+              I am <strong>IMAYANATHAN T</strong>, a final-year B.Tech undergraduate in
+              <strong>Artificial Intelligence and Data Science</strong> at
+              <strong>THE KAVERY ENGINEERING COLLEGE</strong> (2023–2027). My work focuses on
+              combining strong analytical thinking with modern AI engineering to build practical,
+              impactful solutions.
+            </p>
+            <p>
+              Across the data lifecycle, I work with <strong>Python</strong>, <strong>SQL</strong>,
+              <strong>Excel</strong>, <strong>Power BI</strong>, and <strong>Statistics</strong> to
+              clean, analyze, and visualize data — transforming complex datasets into clear,
+              decision-ready insights.
+            </p>
+            <p>
+              On the AI side, I explore <strong>Artificial Intelligence (AI)</strong>,
+              <strong>Machine Learning (ML)</strong>, <strong>Deep Learning (DL)</strong>, and
+              <strong>Natural Language Processing (NLP)</strong>, while building foundations in
+              <strong>AWS</strong> and <strong>DevOps</strong> to take intelligent projects like my
+              <strong>AI Digital Twin</strong> concept toward reliable deployment.
+            </p>
+
+            <div class="focus-tags" aria-label="Core areas of interest">
+              <span class="focus-tag">Data Science</span>
+              <span class="focus-tag">Artificial Intelligence</span>
+              <span class="focus-tag">Machine Learning</span>
+              <span class="focus-tag">Deep Learning &amp; NLP</span>
+              <span class="focus-tag">Power BI &amp; Analytics</span>
+              <span class="focus-tag">AWS &amp; DevOps</span>
+            </div>
+          </div>
+
+          <aside class="glass-card info-card about-profile-node" data-parallax-layer="fast" aria-label="Personal summary">
+            <div class="info-card-header">
+              <div class="info-avatar" aria-hidden="true">IT</div>
+              <div>
+                <h3 class="info-name">IMAYANATHAN T</h3>
+                <p class="info-role">B.Tech AI &amp; Data Science (2023–2027)</p>
+              </div>
+            </div>
+
+            <dl class="info-list">
+              <div class="info-row">
+                <dt>Institution</dt>
+                <dd>THE KAVERY ENGINEERING COLLEGE</dd>
+              </div>
+              <div class="info-row">
+                <dt>Department</dt>
+                <dd>Artificial Intelligence &amp; Data Science</dd>
+              </div>
+              <div class="info-row">
+                <dt>Core Focus</dt>
+                <dd>AI, ML, DL, NLP &amp; Data Science</dd>
+              </div>
+              <div class="info-row">
+                <dt>Analytics</dt>
+                <dd>Python, SQL, Excel, Power BI, Statistics</dd>
+              </div>
+              <div class="info-row">
+                <dt>Cloud &amp; Ops</dt>
+                <dd>AWS &amp; DevOps Fundamentals</dd>
+              </div>
+              <div class="info-row">
+                <dt>Status</dt>
+                <dd>Final Year Student · CGPA 8.0/10</dd>
+              </div>
+              <div class="info-row">
+                <dt>Location</dt>
+                <dd><span class="editable-pill">Chidambaram</span></dd>
+              </div>
+            </dl>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 4. TECHNICAL SKILLS (3D DIGITAL NETWORK) ===================== -->
+    <section class="section universe-section" id="skills" aria-labelledby="skills-title">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-kicker">Core Capabilities</p>
+          <h2 class="section-title" id="skills-title">Technical Skills</h2>
+          <p class="section-subtitle">
+            An interactive 3D digital network connecting all 12 AI, Data Science, Analytics, and Cloud skill domains directly to the central digital core.
+          </p>
+        </div>
+
+        <div class="universe-stage reveal" id="universe-stage">
+          <!-- Animated circuit pathways connecting all 12 skill nodes to the central core -->
+          <svg class="universe-pathways" id="universe-pathways" viewBox="0 0 1200 780" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
+            <!-- Isometric guide diamonds -->
+            <polygon class="iso-guide" points="600,48 1148,390 600,732 52,390"></polygon>
+            <polygon class="iso-guide iso-guide-inner" points="600,154 960,390 600,626 240,390"></polygon>
+            <polygon class="iso-guide iso-guide-core" points="600,282 762,390 600,498 438,390"></polygon>
+
+            <!-- Left Outer (Data Science, SQL, Power BI) -->
+            <g class="circuit-group" data-circuit="datascience">
+              <path class="circuit-base" d="M218,160 L442,160 L530,334"></path>
+              <path class="circuit-pulse" d="M218,160 L442,160 L530,334"></path>
+            </g>
+            <g class="circuit-group" data-circuit="sql">
+              <path class="circuit-base" d="M218,390 L264,390 L264,328 L508,328 L508,368"></path>
+              <path class="circuit-pulse" d="M218,390 L264,390 L264,328 L508,328 L508,368"></path>
+            </g>
+            <g class="circuit-group" data-circuit="powerbi">
+              <path class="circuit-base" d="M218,620 L442,620 L530,446"></path>
+              <path class="circuit-pulse" d="M218,620 L442,620 L530,446"></path>
+            </g>
+
+            <!-- Left Inner (Python, Excel, Statistics) -->
+            <g class="circuit-group" data-circuit="python">
+              <path class="circuit-base" d="M432,242 L488,242 L538,342"></path>
+              <path class="circuit-pulse" d="M432,242 L488,242 L538,342"></path>
+            </g>
+            <g class="circuit-group" data-circuit="excel">
+              <path class="circuit-base" d="M432,390 L504,390"></path>
+              <path class="circuit-pulse" d="M432,390 L504,390"></path>
+            </g>
+            <g class="circuit-group" data-circuit="statistics">
+              <path class="circuit-base" d="M432,538 L488,538 L538,438"></path>
+              <path class="circuit-pulse" d="M432,538 L488,538 L538,438"></path>
+            </g>
+
+            <!-- Right Inner (AI, ML, DL) -->
+            <g class="circuit-group" data-circuit="ai">
+              <path class="circuit-base" d="M768,242 L712,242 L662,342"></path>
+              <path class="circuit-pulse" d="M768,242 L712,242 L662,342"></path>
+            </g>
+            <g class="circuit-group" data-circuit="ml">
+              <path class="circuit-base" d="M768,390 L696,390"></path>
+              <path class="circuit-pulse" d="M768,390 L696,390"></path>
+            </g>
+            <g class="circuit-group" data-circuit="dl">
+              <path class="circuit-base" d="M768,538 L712,538 L662,438"></path>
+              <path class="circuit-pulse" d="M768,538 L712,538 L662,438"></path>
+            </g>
+
+            <!-- Right Outer (NLP, AWS, DevOps) -->
+            <g class="circuit-group" data-circuit="nlp">
+              <path class="circuit-base" d="M982,160 L758,160 L670,334"></path>
+              <path class="circuit-pulse" d="M982,160 L758,160 L670,334"></path>
+            </g>
+            <g class="circuit-group" data-circuit="aws">
+              <path class="circuit-base" d="M982,390 L936,390 L936,328 L692,328 L692,368"></path>
+              <path class="circuit-pulse" d="M982,390 L936,390 L936,328 L692,328 L692,368"></path>
+            </g>
+            <g class="circuit-group" data-circuit="devops">
+              <path class="circuit-base" d="M982,620 L758,620 L670,446"></path>
+              <path class="circuit-pulse" d="M982,620 L758,620 L670,446"></path>
+            </g>
+          </svg>
+
+          <!-- Central AI Processor Digital Core -->
+          <div class="core-platform" role="region" aria-label="Central AI digital core for IMAYANATHAN T">
+            <span class="core-layer core-layer-bottom" aria-hidden="true"></span>
+            <span class="core-layer core-layer-mid" aria-hidden="true"></span>
+            <div class="core-top">
+              <span class="core-status-dot" aria-hidden="true"></span>
+              <svg class="core-chip-svg" viewBox="0 0 64 64" width="44" height="44" aria-hidden="true">
+                <g stroke="#1558C9" stroke-width="2" stroke-linecap="round">
+                  <line x1="20" y1="6" x2="20" y2="14"></line>
+                  <line x1="32" y1="6" x2="32" y2="14"></line>
+                  <line x1="44" y1="6" x2="44" y2="14"></line>
+                  <line x1="20" y1="50" x2="20" y2="58"></line>
+                  <line x1="32" y1="50" x2="32" y2="58"></line>
+                  <line x1="44" y1="50" x2="44" y2="58"></line>
+                  <line x1="6" y1="20" x2="14" y2="20"></line>
+                  <line x1="6" y1="32" x2="14" y2="32"></line>
+                  <line x1="6" y1="44" x2="14" y2="44"></line>
+                  <line x1="50" y1="20" x2="58" y2="20"></line>
+                  <line x1="50" y1="32" x2="58" y2="32"></line>
+                  <line x1="50" y1="44" x2="58" y2="44"></line>
+                </g>
+                <rect x="14" y="14" width="36" height="36" rx="8" fill="#030407" stroke="#1558C9" stroke-width="2"></rect>
+                <rect x="22" y="22" width="20" height="20" rx="4" fill="#1558C9" fill-opacity="0.28" stroke="#D4FF24" stroke-width="1.6"></rect>
+                <circle cx="32" cy="32" r="4" fill="#D4FF24"></circle>
+              </svg>
+              <span class="core-name">IMAYANATHAN T</span>
+              <span class="core-label">AI Digital Core</span>
+            </div>
+          </div>
+
+          <!-- 12 Individual Interactive Skill Cards -->
+          <div class="skill-nodes-grid">
+            <!-- 1. Data Science -->
+            <button
+              type="button"
+              class="skill-node node-datascience"
+              data-circuit-target="datascience"
+              data-node-message="Data Science — Turning raw datasets into structured, actionable insights."
+            >
+              <span class="node-deck" aria-hidden="true"></span>
+              <span class="node-icon" aria-hidden="true">
+                <svg viewBox="0 0 64 44" width="44" height="30">
+                  <line x1="8" y1="37" x2="56" y2="37" stroke="#1558C9" stroke-width="1.8" stroke-linecap="round"></line>
+                  <rect class="chart-bar" x="14" y="22" width="7" height="15" rx="2" fill="#1558C9"></rect>
+                  <rect class="chart-bar chart-bar-2" x="27" y="15" width="7" height="22" rx="2" fill="#1558C9"></rect>
+                  <rect class="chart-bar chart-bar-3" x="40" y="9" width="7" height="28" rx="2" fill="#D4FF24"></rect>
+                  <polyline points="17 19 30 12 43 6 54 11" fill="none" stroke="#D4FF24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></polyline>
+                </svg>
+              </span>
+              <span class="node-title">Data Science</span>
+              <span class="node-sub">Insights &amp; data workflows</span>
+            </button>
+
+            <!-- 2. Python -->
+            <button
+              type="button"
+              class="skill-node node-python"
+              data-circuit-target="python"
+              data-node-message="Python — Clean scripting, data analysis, and AI prototyping."
+            >
+              <span class="node-deck" aria-hidden="true"></span>
+              <span class="node-icon" aria-hidden="true">
+                <svg viewBox="0 0 64 44" width="44" height="30">
+                  <rect x="6" y="4" width="52" height="36" rx="7" fill="#030407" stroke="#1558C9" stroke-width="1.8"></rect>
+                  <circle cx="15" cy="12" r="2.2" fill="#D4FF24"></circle>
+                  <circle cx="23" cy="12" r="2.2" fill="#1558C9"></circle>
+                  <polyline points="16 23 24 28 16 33" fill="none" stroke="#D4FF24" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></polyline>
+                  <line x1="28" y1="33" x2="41" y2="33" stroke="#1558C9" stroke-width="2.4" stroke-linecap="round"></line>
+                </svg>
+              </span>
+              <span class="node-title">Python</span>
+              <span class="node-sub">Scripting &amp; AI pipelines</span>
+            </button>
+
+            <!-- 3. SQL -->
+            <button
+              type="button"
+              class="skill-node node-sql"
+              data-circuit-target="sql"
+              data-node-message="SQL — Querying, joining, and managing relational databases."
+            >
+              <span class="node-deck" aria-hidden="true"></span>
+              <span class="node-icon" aria-hidden="true">
+                <svg viewBox="0 0 64 44" width="44" height="30">
+                  <ellipse cx="30" cy="11" rx="17" ry="5.5" fill="#030407" stroke="#1558C9" stroke-width="1.8"></ellipse>
+                  <path d="M13 11v11c0 3 7.6 5.5 17 5.5s17-2.5 17-5.5V11" fill="#030407" fill-opacity="0.72" stroke="#1558C9" stroke-width="1.8"></path>
+                  <path d="M13 22v11c0 3 7.6 5.5 17 5.5s17-2.5 17-5.5V22" fill="none" stroke="#1558C9" stroke-width="1.8"></path>
+                  <circle class="sql-dot" cx="54" cy="15" r="2.6" fill="#D4FF24"></circle>
+                  <circle class="sql-dot sql-dot-2" cx="54" cy="28" r="2.3" fill="#1558C9"></circle>
+                </svg>
+              </span>
+              <span class="node-title">SQL</span>
+              <span class="node-sub">Relational data queries</span>
+            </button>
+
+            <!-- 4. Excel -->
+            <button
+              type="button"
+              class="skill-node node-excel"
+              data-circuit-target="excel"
+              data-node-message="Excel — Spreadsheets, formulas, pivot analysis, and cleaning."
+            >
+              <span class="node-deck" aria-hidden="true"></span>
+              <span class="node-icon" aria-hidden="true">
+                <svg viewBox="0 0 64 44" width="44" height="30">
+                  <rect x="8" y="4" width="48" height="36" rx="5" fill="#030407" stroke="#1558C9" stroke-width="1.8"></rect>
+                  <line x1="8" y1="15" x2="56" y2="15" stroke="#1558C9" stroke-width="1.4"></line>
+                  <line x1="8" y1="27" x2="56" y2="27" stroke="#1558C9" stroke-width="1.4"></line>
+                  <line x1="25" y1="4" x2="25" y2="40" stroke="#1558C9" stroke-width="1.4"></line>
+                  <line x1="41" y1="4" x2="41" y2="40" stroke="#1558C9" stroke-width="1.4"></line>
+                  <path d="M13 8l7 4M20 8l-7 4" stroke="#D4FF24" stroke-width="1.9" stroke-linecap="round"></path>
+                  <rect x="28" y="18" width="10" height="6" rx="1.5" fill="#D4FF24" fill-opacity="0.72"></rect>
+                </svg>
+              </span>
+              <span class="node-title">Excel</span>
+              <span class="node-sub">Sheets, pivots &amp; formulas</span>
+            </button>
+
+            <!-- 5. Power BI -->
+            <button
+              type="button"
+              class="skill-node node-powerbi"
+              data-circuit-target="powerbi"
+              data-node-message="Power BI — Interactive dashboards and visual reporting."
+            >
+              <span class="node-deck" aria-hidden="true"></span>
+              <span class="node-icon" aria-hidden="true">
+                <svg viewBox="0 0 64 44" width="44" height="30">
+                  <rect x="11" y="23" width="10" height="17" rx="3" fill="#1558C9"></rect>
+                  <rect x="27" y="14" width="10" height="26" rx="3" fill="#1558C9" fill-opacity="0.9"></rect>
+                  <rect x="43" y="5" width="10" height="35" rx="3" fill="#D4FF24"></rect>
+                  <circle cx="16" cy="18" r="2.2" fill="#D4FF24"></circle>
+                </svg>
+              </span>
+              <span class="node-title">Power BI</span>
+              <span class="node-sub">Dashboards &amp; BI visuals</span>
+            </button>
+
+            <!-- 6. Statistics -->
+            <button
+              type="button"
+              class="skill-node node-statistics"
+              data-circuit-target="statistics"
+              data-node-message="Statistics — Probability, distributions, and hypothesis thinking."
+            >
+              <span class="node-deck" aria-hidden="true"></span>
+              <span class="node-icon" aria-hidden="true">
+                <svg viewBox="0 0 64 44" width="44" height="30">
+                  <line x1="8" y1="36" x2="56" y2="36" stroke="#1558C9" stroke-width="1.8" stroke-linecap="round"></line>
+                  <path d="M10 35 C19 35, 23 8, 32 8 C41 8, 45 35, 54 35" fill="#1558C9" fill-opacity="0.22" stroke="#D4FF24" stroke-width="2.1" stroke-linecap="round"></path>
+                  <line x1="32" y1="8" x2="32" y2="36" stroke="#1558C9" stroke-width="1.5" stroke-dasharray="3 3"></line>
+                  <circle cx="32" cy="8" r="2.8" fill="#D4FF24"></circle>
+                </svg>
+              </span>
+              <span class="node-title">Statistics</span>
+              <span class="node-sub">Probability &amp; analysis</span>
+            </button>
+
+            <!-- 7. Artificial Intelligence (AI) -->
+            <button
+              type="button"
+              class="skill-node node-ai"
+              data-circuit-target="ai"
+              data-node-message="Artificial Intelligence (AI) — Intelligent reasoning and automated systems."
+            >
+              <span class="node-deck" aria-hidden="true"></span>
+              <span class="node-icon" aria-hidden="true">
+                <svg viewBox="0 0 64 44" width="44" height="30">
+                  <rect x="17" y="7" width="30" height="30" rx="7" fill="#030407" stroke="#1558C9" stroke-width="1.9"></rect>
+                  <g stroke="#1558C9" stroke-width="1.8" stroke-linecap="round">
+                    <line x1="25" y1="2" x2="25" y2="7"></line>
+                    <line x1="39" y1="2" x2="39" y2="7"></line>
+                    <line x1="25" y1="37" x2="25" y2="42"></line>
+                    <line x1="39" y1="37" x2="39" y2="42"></line>
+                    <line x1="11" y1="16" x2="17" y2="16"></line>
+                    <line x1="11" y1="28" x2="17" y2="28"></line>
+                    <line x1="47" y1="16" x2="53" y2="16"></line>
+                    <line x1="47" y1="28" x2="53" y2="28"></line>
+                  </g>
+                  <path d="M32 13l2.2 5.8L40 21l-5.8 2.2L32 29l-2.2-5.8L24 21l5.8-2.2z" fill="#D4FF24"></path>
+                </svg>
+              </span>
+              <span class="node-title">Artificial Intelligence (AI)</span>
+              <span class="node-sub">Intelligent decision systems</span>
+            </button>
+
+            <!-- 8. Machine Learning (ML) -->
+            <button
+              type="button"
+              class="skill-node node-ml"
+              data-circuit-target="ml"
+              data-node-message="Machine Learning (ML) — Pattern learning and predictive classification."
+            >
+              <span class="node-deck" aria-hidden="true"></span>
+              <span class="node-icon" aria-hidden="true">
+                <svg viewBox="0 0 64 44" width="44" height="30">
+                  <g stroke="#1558C9" stroke-width="1.5">
+                    <line x1="13" y1="11" x2="32" y2="10"></line>
+                    <line x1="13" y1="11" x2="32" y2="22"></line>
+                    <line x1="13" y1="22" x2="32" y2="22"></line>
+                    <line x1="13" y1="33" x2="32" y2="22"></line>
+                    <line x1="13" y1="33" x2="32" y2="34"></line>
+                    <line x1="32" y1="10" x2="51" y2="17"></line>
+                    <line x1="32" y1="22" x2="51" y2="17"></line>
+                    <line x1="32" y1="22" x2="51" y2="29"></line>
+                    <line x1="32" y1="34" x2="51" y2="29"></line>
+                  </g>
+                  <circle cx="13" cy="11" r="3.6" fill="#1558C9"></circle>
+                  <circle cx="13" cy="22" r="3.6" fill="#1558C9"></circle>
+                  <circle cx="13" cy="33" r="3.6" fill="#1558C9"></circle>
+                  <circle class="nn-pulse" cx="32" cy="10" r="3.8" fill="#D4FF24"></circle>
+                  <circle class="nn-pulse nn-pulse-2" cx="32" cy="22" r="4" fill="#D4FF24"></circle>
+                  <circle cx="32" cy="34" r="3.8" fill="#1558C9"></circle>
+                  <circle cx="51" cy="17" r="3.8" fill="#D4FF24"></circle>
+                  <circle cx="51" cy="29" r="3.8" fill="#1558C9"></circle>
+                </svg>
+              </span>
+              <span class="node-title">Machine Learning (ML)</span>
+              <span class="node-sub">Predictive model training</span>
+            </button>
+
+            <!-- 9. Deep Learning (DL) -->
+            <button
+              type="button"
+              class="skill-node node-dl"
+              data-circuit-target="dl"
+              data-node-message="Deep Learning (DL) — Multi-layer neural networks and AI models."
+            >
+              <span class="node-deck" aria-hidden="true"></span>
+              <span class="node-icon" aria-hidden="true">
+                <svg viewBox="0 0 64 44" width="44" height="30">
+                  <path d="M32 8c-4.3-3-11-1.8-13.5 2.8-4.4.4-7.4 4.2-6.9 8.4-2.6 3-2.3 7.7.8 10.3.5 4.5 4.5 8 9.1 8 2.6 2.4 7.3 2.6 10.5.4" fill="#030407" stroke="#1558C9" stroke-width="1.8" stroke-linecap="round"></path>
+                  <path d="M32 8c4.3-3 11-1.8 13.5 2.8 4.4.4 7.4 4.2 6.9 8.4 2.6 3 2.3 7.7-.8 10.3-.5 4.5-4.5 8-9.1 8-2.6 2.4-7.3 2.6-10.5.4" fill="#030407" stroke="#1558C9" stroke-width="1.8" stroke-linecap="round"></path>
+                  <line x1="22" y1="16" x2="42" y2="16" stroke="#1558C9" stroke-width="1.4"></line>
+                  <line x1="20" y1="27" x2="44" y2="27" stroke="#1558C9" stroke-width="1.4"></line>
+                  <circle class="nn-pulse" cx="27" cy="22" r="2.8" fill="#D4FF24"></circle>
+                  <circle class="nn-pulse nn-pulse-2" cx="37" cy="22" r="2.8" fill="#D4FF24"></circle>
+                  <circle cx="22" cy="16" r="2.3" fill="#D4FF24"></circle>
+                  <circle cx="42" cy="16" r="2.3" fill="#D4FF24"></circle>
+                </svg>
+              </span>
+              <span class="node-title">Deep Learning (DL)</span>
+              <span class="node-sub">Neural networks &amp; AI models</span>
+            </button>
+
+            <!-- 10. Natural Language Processing (NLP) -->
+            <button
+              type="button"
+              class="skill-node node-nlp"
+              data-circuit-target="nlp"
+              data-node-message="Natural Language Processing (NLP) — Text understanding and classification."
+            >
+              <span class="node-deck" aria-hidden="true"></span>
+              <span class="node-icon" aria-hidden="true">
+                <svg viewBox="0 0 64 44" width="44" height="30">
+                  <path d="M10 9a5 5 0 0 1 5-5h34a5 5 0 0 1 5 5v18a5 5 0 0 1-5 5H27l-10 8v-8h-2a5 5 0 0 1-5-5z" fill="#030407" stroke="#1558C9" stroke-width="1.8" stroke-linejoin="round"></path>
+                  <line x1="19" y1="14" x2="45" y2="14" stroke="#D4FF24" stroke-width="2.1" stroke-linecap="round"></line>
+                  <line x1="19" y1="22" x2="36" y2="22" stroke="#1558C9" stroke-width="2.1" stroke-linecap="round"></line>
+                  <circle cx="44" cy="22" r="2.5" fill="#D4FF24"></circle>
+                </svg>
+              </span>
+              <span class="node-title">Natural Language Processing (NLP)</span>
+              <span class="node-sub">Text &amp; language AI</span>
+            </button>
+
+            <!-- 11. AWS -->
+            <button
+              type="button"
+              class="skill-node node-aws"
+              data-circuit-target="aws"
+              data-node-message="AWS — Cloud computing infrastructure and scalable services."
+            >
+              <span class="node-deck" aria-hidden="true"></span>
+              <span class="node-icon" aria-hidden="true">
+                <svg viewBox="0 0 64 44" width="44" height="30">
+                  <path d="M18 29h29a9 9 0 0 0 1.4-17.9A13 13 0 0 0 23.8 9.2 8.5 8.5 0 0 0 18 29z" fill="#030407" stroke="#1558C9" stroke-width="1.9" stroke-linejoin="round"></path>
+                  <path d="M17 34c9 5.5 21 5.5 30 0" fill="none" stroke="#D4FF24" stroke-width="2.1" stroke-linecap="round"></path>
+                  <polyline points="43 32 47 34 45 38" fill="none" stroke="#D4FF24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></polyline>
+                </svg>
+              </span>
+              <span class="node-title">AWS</span>
+              <span class="node-sub">Cloud services &amp; compute</span>
+            </button>
+
+            <!-- 12. DevOps -->
+            <button
+              type="button"
+              class="skill-node node-devops"
+              data-circuit-target="devops"
+              data-node-message="DevOps — Continuous integration, automation, and delivery."
+            >
+              <span class="node-deck" aria-hidden="true"></span>
+              <span class="node-icon" aria-hidden="true">
+                <svg viewBox="0 0 64 44" width="44" height="30">
+                  <path d="M19 14c-6 0-10 4-10 8s4 8 10 8c6 0 10-8 13-8s7 8 13 8c6 0 10-4 10-8s-4-8-10-8c-6 0-10 8-13 8s-7-8-13-8z" fill="none" stroke="#1558C9" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"></path>
+                  <path d="M19 14c-6 0-10 4-10 8s4 8 10 8" fill="none" stroke="#D4FF24" stroke-width="2" stroke-linecap="round"></path>
+                  <circle class="nn-pulse" cx="45" cy="22" r="2.6" fill="#D4FF24"></circle>
+                </svg>
+              </span>
+              <span class="node-title">DevOps</span>
+              <span class="node-sub">CI/CD &amp; automation flow</span>
+            </button>
+          </div>
+
+          <!-- Connected Portfolio Quick Navigation Nodes -->
+          <div class="nav-nodes-ring" aria-label="Interactive portfolio navigation nodes">
+            <a href="#about" class="nav-node">About Me</a>
+            <a href="#skills" class="nav-node">Skills</a>
+            <a href="#projects" class="nav-node">Projects</a>
+            <a href="#education" class="nav-node">Education</a>
+            <a href="#contact" class="nav-node">Contact</a>
+            <a
+              href="assets/resume.pdf"
+              class="nav-node"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Open IMAYANATHAN T Resume PDF in a new tab"
+            >
+              Resume
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 5. PROJECTS ===================== -->
+    <section class="section section-alt" id="projects" aria-labelledby="projects-title">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-kicker">Featured Work</p>
+          <h2 class="section-title" id="projects-title">Projects</h2>
+          <p class="section-subtitle">
+            Personal AI innovation focused on intelligent assistance, context awareness, and memory-based learning.
+          </p>
+        </div>
+
+        <article class="glass-card project-featured project-twin reveal">
+          <div class="project-media">
+            <svg class="project-svg twin-svg" viewBox="0 0 720 480" role="img" aria-label="AI Digital Twin – Personal Intelligence System neural brain and digital human avatar illustration">
+              <defs>
+                <linearGradient id="twinBg" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#030407"></stop>
+                  <stop offset="55%" stop-color="#070d1b"></stop>
+                  <stop offset="100%" stop-color="#030407"></stop>
+                </linearGradient>
+                <radialGradient id="twinGlow" cx="50%" cy="48%" r="48%">
+                  <stop offset="0%" stop-color="#1558C9" stop-opacity="0.46"></stop>
+                  <stop offset="55%" stop-color="#D4FF24" stop-opacity="0.1"></stop>
+                  <stop offset="100%" stop-color="#030407" stop-opacity="0"></stop>
+                </radialGradient>
+                <linearGradient id="twinAccentGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#1558C9"></stop>
+                  <stop offset="100%" stop-color="#D4FF24"></stop>
+                </linearGradient>
+                <linearGradient id="twinBodyGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+                  <stop offset="0%" stop-color="#1558C9" stop-opacity="0.52"></stop>
+                  <stop offset="100%" stop-color="#030407" stop-opacity="0.92"></stop>
+                </linearGradient>
+              </defs>
+
+              <!-- Midnight cyber background -->
+              <rect width="720" height="480" fill="url(#twinBg)"></rect>
+              <rect width="720" height="480" fill="url(#twinGlow)"></rect>
+
+              <!-- Top HUD status bar -->
+              <rect x="28" y="22" width="664" height="36" rx="10" fill="#0b101b" fill-opacity="0.85" stroke="#1558C9" stroke-opacity="0.45"></rect>
+              <circle cx="48" cy="40" r="4" fill="#D4FF24"></circle>
+              <circle cx="63" cy="40" r="4" fill="#1558C9"></circle>
+              <text x="80" y="45" fill="#d3d8e2" font-size="11.5" font-family="ui-monospace, Menlo, monospace">digital_twin // personal intelligence core</text>
+              <text x="672" y="45" text-anchor="end" fill="#D4FF24" font-size="10.5" font-weight="700" font-family="ui-monospace, Menlo, monospace">AI ACTIVE</text>
+
+              <!-- Orbital neural rings -->
+              <g class="twin-orbit-slow" transform-origin="360 258">
+                <circle cx="360" cy="258" r="154" fill="none" stroke="#1558C9" stroke-opacity="0.34" stroke-width="1.4" stroke-dasharray="10 10"></circle>
+                <circle cx="360" cy="104" r="4.5" fill="#D4FF24"></circle>
+                <circle cx="514" cy="258" r="4" fill="#1558C9"></circle>
+                <circle cx="360" cy="412" r="4" fill="#1558C9"></circle>
+                <circle cx="206" cy="258" r="4.5" fill="#D4FF24"></circle>
+              </g>
+              <circle cx="360" cy="258" r="122" fill="none" stroke="url(#twinAccentGrad)" stroke-opacity="0.38" stroke-width="1.3"></circle>
+
+              <!-- Outer neural network connections -->
+              <g class="twin-synapses" stroke="#1558C9" stroke-width="1.6" stroke-opacity="0.72">
+                <line x1="168" y1="158" x2="296" y2="210"></line>
+                <line x1="148" y1="342" x2="288" y2="286"></line>
+                <line x1="552" y1="158" x2="424" y2="210"></line>
+                <line x1="572" y1="342" x2="432" y2="286"></line>
+                <line x1="168" y1="158" x2="148" y2="342" stroke-opacity="0.28" stroke-dasharray="4 6"></line>
+                <line x1="552" y1="158" x2="572" y2="342" stroke-opacity="0.28" stroke-dasharray="4 6"></line>
+              </g>
+
+              <!-- Satellite capability tags -->
+              <g font-family="ui-monospace, Menlo, monospace" font-size="10.5" font-weight="600">
+                <rect x="86" y="138" width="96" height="32" rx="16" fill="#0b101b" stroke="#1558C9"></rect>
+                <circle cx="104" cy="154" r="3.5" fill="#D4FF24"></circle>
+                <text x="116" y="158" fill="#f4f6fa">MEMORY</text>
+
+                <rect x="64" y="328" width="102" height="32" rx="16" fill="#0b101b" stroke="#1558C9"></rect>
+                <circle cx="82" cy="344" r="3.5" fill="#D4FF24"></circle>
+                <text x="94" y="348" fill="#f4f6fa">CONTEXT</text>
+
+                <rect x="538" y="138" width="90" height="32" rx="16" fill="#0b101b" stroke="#1558C9"></rect>
+                <circle cx="556" cy="154" r="3.5" fill="#D4FF24"></circle>
+                <text x="568" y="158" fill="#f4f6fa">LEARN</text>
+
+                <rect x="554" y="328" width="84" height="32" rx="16" fill="#0b101b" stroke="#1558C9"></rect>
+                <circle cx="572" cy="344" r="3.5" fill="#D4FF24"></circle>
+                <text x="584" y="348" fill="#f4f6fa">CHAT</text>
+              </g>
+
+              <!-- Digital Human Avatar Silhouette -->
+              <path d="M262 436 C262 362 302 326 360 326 C418 326 458 362 458 436" fill="url(#twinBodyGrad)" stroke="url(#twinAccentGrad)" stroke-width="2"></path>
+              <path d="M332 328 L360 364 L388 328" fill="none" stroke="#D4FF24" stroke-opacity="0.7" stroke-width="1.8" stroke-linecap="round"></path>
+
+              <!-- Stylized Avatar Head -->
+              <circle cx="360" cy="236" r="68" fill="#0b101b" stroke="url(#twinAccentGrad)" stroke-width="2.4"></circle>
+
+              <!-- Glowing AI Brain / Neural Mesh Inside Head -->
+              <path d="M360 186c-14-9-34-4-41 11-12 2-20 14-18 27-7 10-5 24 4 32 2 14 14 25 28 25 8 7 19 8 27 2" fill="#1558C9" fill-opacity="0.18" stroke="#1558C9" stroke-width="1.8" stroke-linecap="round"></path>
+              <path d="M360 186c14-9 34-4 41 11 12 2 20 14 18 27 7 10 5 24-4 32-2 14-14 25-28 25-8 7-19 8-27 2" fill="#1558C9" fill-opacity="0.18" stroke="#1558C9" stroke-width="1.8" stroke-linecap="round"></path>
+              <g stroke="#D4FF24" stroke-opacity="0.65" stroke-width="1.3">
+                <line x1="330" y1="214" x2="360" y2="234"></line>
+                <line x1="390" y1="214" x2="360" y2="234"></line>
+                <line x1="322" y1="246" x2="360" y2="234"></line>
+                <line x1="398" y1="246" x2="360" y2="234"></line>
+                <line x1="338" y1="268" x2="360" y2="234"></line>
+                <line x1="382" y1="268" x2="360" y2="234"></line>
+              </g>
+              <circle class="twin-node" cx="330" cy="214" r="4" fill="#D4FF24"></circle>
+              <circle class="twin-node twin-node-2" cx="390" cy="214" r="4" fill="#D4FF24"></circle>
+              <circle class="twin-node twin-node-3" cx="322" cy="246" r="3.6" fill="#1558C9"></circle>
+              <circle class="twin-node twin-node-4" cx="398" cy="246" r="3.6" fill="#1558C9"></circle>
+              <circle cx="338" cy="268" r="3.8" fill="#D4FF24"></circle>
+              <circle cx="382" cy="268" r="3.8" fill="#D4FF24"></circle>
+              <circle class="twin-core-dot" cx="360" cy="234" r="6.5" fill="#D4FF24"></circle>
+
+              <text x="360" y="458" text-anchor="middle" fill="#9aa3b2" font-size="11.5">AI Digital Twin — Neural Intelligence Concept</text>
+            </svg>
+            <span class="project-media-badge">Featured AI Project</span>
+          </div>
+
+          <div class="project-body">
+            <div class="project-status-row">
+              <span class="status-badge status-dev">
+                <span class="badge-dot" aria-hidden="true"></span>
+                Personal AI Concept
+              </span>
+              <span class="project-type">Artificial Intelligence | Machine Learning | Personal AI</span>
+            </div>
+
+            <h3 class="project-title">
+              AI Digital Twin – Personal Intelligence System
+            </h3>
+
+            <p class="project-overview">
+              An intelligent AI-powered personal digital twin system designed to understand user
+              preferences, learn from personal information and interactions, and provide
+              personalized intelligent assistance.
+            </p>
+
+            <div class="project-block">
+              <h4 class="project-label">Key features</h4>
+              <ul class="feature-list feature-list-grid">
+                <li>
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  Personal Intelligence System
+                </li>
+                <li>
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  AI-Based Personalization
+                </li>
+                <li>
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  Intelligent Chat Assistant
+                </li>
+                <li>
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  Context-Aware Responses
+                </li>
+                <li>
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  Memory-Based Learning
+                </li>
+                <li>
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  Personalized Recommendations
+                </li>
+              </ul>
+            </div>
+
+            <div class="project-block">
+              <h4 class="project-label">Focus areas</h4>
+              <div class="tag-group">
+                <span class="mini-tag">Artificial Intelligence</span>
+                <span class="mini-tag">Machine Learning</span>
+                <span class="mini-tag">Personal AI</span>
+              </div>
+            </div>
+
+            <div class="project-actions">
+              <button
+                type="button"
+                class="btn btn-primary btn-sm"
+                id="view-project-btn"
+                aria-haspopup="dialog"
+                aria-controls="project-modal"
+              >
+                <span>View Project</span>
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M5 12h14M13 6l6 6-6 6"></path>
+                </svg>
+              </button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <!-- Accessible Project Overview Modal -->
+      <div class="project-modal-backdrop" id="project-modal" role="dialog" aria-modal="true" aria-labelledby="project-modal-title" hidden>
+        <div class="project-modal-card">
+          <div class="project-modal-header">
+            <div>
+              <p class="project-modal-kicker">Artificial Intelligence | Machine Learning | Personal AI</p>
+              <h3 class="project-modal-title" id="project-modal-title">AI Digital Twin – Personal Intelligence System</h3>
+            </div>
+            <button type="button" class="assistant-icon-btn" id="project-modal-close" aria-label="Close project details">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+                <path d="M18 6L6 18M6 6l12 12"></path>
+              </svg>
+            </button>
+          </div>
+          <p class="project-modal-desc">
+            An intelligent AI-powered personal digital twin system designed to understand user
+            preferences, learn from personal information and interactions, and provide
+            personalized intelligent assistance.
+          </p>
+          <ul class="feature-list feature-list-grid">
+            <li><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>Personal Intelligence System</li>
+            <li><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>AI-Based Personalization</li>
+            <li><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>Intelligent Chat Assistant</li>
+            <li><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>Context-Aware Responses</li>
+            <li><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>Memory-Based Learning</li>
+            <li><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>Personalized Recommendations</li>
+          </ul>
+          <p class="project-modal-note">
+            Repository and live demo links will be added once published.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 6. EDUCATION ===================== -->
+    <section class="section" id="education" aria-labelledby="education-title">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-kicker">Academic Background</p>
+          <h2 class="section-title" id="education-title">Education</h2>
+          <p class="section-subtitle">
+            Academic degree details and clearly marked placeholders for dates, scores, and earlier schooling.
+          </p>
+        </div>
+
+        <ol class="timeline">
+          <li class="timeline-item reveal">
+            <span class="timeline-marker" aria-hidden="true"></span>
+            <div class="glass-card timeline-card">
+              <div class="timeline-top">
+                <span class="timeline-badge">Current</span>
+                <span class="timeline-badge is-muted">2023 – 2027</span>
+              </div>
+              <h3 class="timeline-heading">THE KAVERY ENGINEERING COLLEGE</h3>
+              <p class="timeline-sub">Department of Artificial Intelligence and Data Science</p>
+              <p class="timeline-detail">
+                Final Year Student — focusing on artificial intelligence, data science,
+                machine learning fundamentals, databases, and web technologies.
+              </p>
+              <dl class="edu-meta-grid">
+                <div>
+                  <dt>Degree</dt>
+                  <dd>B.Tech — Artificial Intelligence and Data Science</dd>
+                </div>
+                <div>
+                  <dt>Academic Score</dt>
+                  <dd>CGPA: 8.0 / 10</dd>
+                </div>
+                <div>
+                  <dt>Duration</dt>
+                  <dd>2023 – 2027</dd>
+                </div>
+              </dl>
+            </div>
+          </li>
+
+          <li class="timeline-item reveal" data-delay="1">
+            <span class="timeline-marker is-muted" aria-hidden="true"></span>
+            <div class="glass-card timeline-card">
+              <div class="timeline-top">
+                <span class="timeline-badge is-muted">Higher Secondary</span>
+                <span class="timeline-badge is-muted">2022 – 2023</span>
+              </div>
+              <h3 class="timeline-heading">D.G.M HIGHER SECONDARY SCHOOL</h3>
+              <p class="timeline-sub">12th Standard</p>
+              <dl class="edu-meta-grid">
+                <div>
+                  <dt>Score</dt>
+                  <dd>55%</dd>
+                </div>
+                <div>
+                  <dt>Year</dt>
+                  <dd>2022 – 2023</dd>
+                </div>
+              </dl>
+            </div>
+          </li>
+
+          <li class="timeline-item reveal" data-delay="2">
+            <span class="timeline-marker is-muted" aria-hidden="true"></span>
+            <div class="glass-card timeline-card is-placeholder-card">
+              <div class="timeline-top">
+                <span class="timeline-badge is-muted">Higher Secondary</span>
+                <span class="editable-pill"> 2019 – 20220</span>
+              </div>
+              <h3 class="timeline-heading">D.G.M HIGHER SECONDARY SCHOOL</h3>
+              <p class="timeline-sub">Board Placeholder</p>
+              <dl class="edu-meta-grid">
+                <div>
+                  <dt>Score</dt>
+                  <dd><span class="editable-inline">60%</span></dd>
+                </div>
+               
+              </dl>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===================== 7. CERTIFICATIONS ===================== -->
+    <section class="section section-alt cert-live-section" id="certifications" aria-labelledby="certs-title">
+      <!-- Always-Running Live Animated Background -->
+      <div class="cert-live-bg" id="cert-live-bg" aria-hidden="true">
+        <div class="cert-live-grid"></div>
+        <div class="cert-live-waves">
+          <svg class="cert-wave cert-wave-1" viewBox="0 0 2880 240" preserveAspectRatio="none">
+            <path d="M0,128 C240,48 480,208 720,128 C960,48 1200,208 1440,128 C1680,48 1920,208 2160,128 C2400,48 2640,208 2880,128 L2880,240 L0,240 Z"></path>
+          </svg>
+          <svg class="cert-wave cert-wave-2" viewBox="0 0 2880 240" preserveAspectRatio="none">
+            <path d="M0,152 C240,224 480,80 720,152 C960,224 1200,80 1440,152 C1680,224 1920,80 2160,152 C2400,224 2640,80 2880,152 L2880,240 L0,240 Z"></path>
+          </svg>
+          <svg class="cert-wave cert-wave-3" viewBox="0 0 2880 240" preserveAspectRatio="none">
+            <path d="M0,112 C180,32 540,192 720,112 C900,32 1260,192 1440,112 C1620,32 1980,192 2160,112 C2340,32 2700,192 2880,112"></path>
+          </svg>
+        </div>
+        <div class="cert-live-orbs">
+          <span class="cert-orb cert-orb-1"></span>
+          <span class="cert-orb cert-orb-2"></span>
+          <span class="cert-orb cert-orb-3"></span>
+        </div>
+        <div class="cert-live-particles">
+          <span class="cert-particle cp-1"></span>
+          <span class="cert-particle cp-2"></span>
+          <span class="cert-particle cp-3"></span>
+          <span class="cert-particle cp-4"></span>
+          <span class="cert-particle cp-5"></span>
+          <span class="cert-particle cp-6"></span>
+          <span class="cert-particle cp-7"></span>
+          <span class="cert-particle cp-8"></span>
+          <span class="cert-particle cp-9"></span>
+          <span class="cert-particle cp-10"></span>
+          <span class="cert-particle cp-11"></span>
+          <span class="cert-particle cp-12"></span>
+        </div>
+        <div class="cert-live-3d">
+          <div class="cert-geo cert-geo-cube">
+            <span class="cube-face cf-front"></span>
+            <span class="cube-face cf-back"></span>
+            <span class="cube-face cf-left"></span>
+            <span class="cube-face cf-right"></span>
+            <span class="cube-face cf-top"></span>
+            <span class="cube-face cf-bottom"></span>
+          </div>
+          <div class="cert-geo cert-geo-ring cert-geo-ring-1"></div>
+          <div class="cert-geo cert-geo-ring cert-geo-ring-2"></div>
+          <div class="cert-geo cert-geo-diamond"></div>
+          <div class="cert-geo cert-geo-octa"></div>
+        </div>
+        <div class="cert-live-vignette"></div>
+      </div>
+
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-kicker">Credentials</p>
+          <h2 class="section-title" id="certs-title">Certifications</h2>
+          <p class="section-subtitle">
+            Verified internship certificates and excellence awards — click any certificate to inspect it in full size.
+          </p>
+        </div>
+
+        <div class="certs-grid">
+          <article class="glass-card cert-card cert-card-filled reveal">
+            <button
+              type="button"
+              class="cert-img-btn"
+              data-cert-src="assets/images/cert-skillup.jpg"
+              data-cert-title="Java Full Stack Development Internship — Skill Up Tech Solution"
+              aria-label="View full size certificate: Java Full Stack Development Internship at Skill Up Tech Solution"
+            >
+              <img
+                src="assets/images/cert-skillup.jpg"
+                alt="Certificate of Completion for IMAYANATHAN T — Java Full Stack Development Internship at Skill Up Tech Solution"
+                class="cert-img"
+                loading="lazy"
+              >
+              <span class="cert-zoom-hint" aria-hidden="true">View Full Size</span>
+            </button>
+            <div class="cert-body">
+              <span class="cert-tag cert-tag-verified">Certificate of Completion</span>
+              <h3>Java Full Stack Development</h3>
+              <p class="cert-meta">Skill Up Tech Solution — May 22, 2025 to July 24, 2025</p>
+              <p class="cert-desc">Successfully completed internship demonstrating strong skills in full stack web development.</p>
+              <button
+                type="button"
+                class="text-link-btn"
+                data-cert-src="assets/images/cert-skillup.jpg"
+                data-cert-title="Java Full Stack Development Internship — Skill Up Tech Solution"
+              >
+                View Certificate
+              </button>
+            </div>
+          </article>
+
+          <article class="glass-card cert-card cert-card-filled reveal" data-delay="1">
+            <button
+              type="button"
+              class="cert-img-btn"
+              data-cert-src="assets/images/cert-teckkey-uiux.jpg"
+              data-cert-title="UI-UX Internship Certificate of Completion — Teckkey"
+              aria-label="View full size certificate: UI-UX Internship at Teckkey"
+            >
+              <img
+                src="assets/images/cert-teckkey-uiux.jpg"
+                alt="Certificate of Completion for IMAYANATHAN T — UI-UX Internship at Teckkey"
+                class="cert-img"
+                loading="lazy"
+              >
+              <span class="cert-zoom-hint" aria-hidden="true">View Full Size</span>
+            </button>
+            <div class="cert-body">
+              <span class="cert-tag cert-tag-verified">Certificate of Completion</span>
+              <h3>UI-UX Internship</h3>
+              <p class="cert-meta">Teckkey — July 5, 2025 to August 5, 2025</p>
+              <p class="cert-desc">Completed UI-UX internship covering responsive layouts, wireframes, and user-centered prototypes.</p>
+              <button
+                type="button"
+                class="text-link-btn"
+                data-cert-src="assets/images/cert-teckkey-uiux.jpg"
+                data-cert-title="UI-UX Internship Certificate of Completion — Teckkey"
+              >
+                View Certificate
+              </button>
+            </div>
+          </article>
+
+          <article class="glass-card cert-card cert-card-filled reveal" data-delay="2">
+            <button
+              type="button"
+              class="cert-img-btn"
+              data-cert-src="assets/images/cert-teckkey-excellence.jpg"
+              data-cert-title="Certificate of Excellence — UI UX Internship at Teckkey"
+              aria-label="View full size certificate: Certificate of Excellence at Teckkey"
+            >
+              <img
+                src="assets/images/cert-teckkey-excellence.jpg"
+                alt="Certificate of Excellence for IMAYANATHAN T — UI UX Internship at Teckkey"
+                class="cert-img"
+                loading="lazy"
+              >
+              <span class="cert-zoom-hint" aria-hidden="true">View Full Size</span>
+            </button>
+            <div class="cert-body">
+              <span class="cert-tag cert-tag-excellence">Certificate of Excellence</span>
+              <h3>UI UX Internship — Excellence</h3>
+              <p class="cert-meta">Teckkey — July 5, 2025 to August 5, 2025</p>
+              <p class="cert-desc">Recognized for excellent attendance, project support, teamwork, and active involvement throughout the internship.</p>
+              <button
+                type="button"
+                class="text-link-btn"
+                data-cert-src="assets/images/cert-teckkey-excellence.jpg"
+                data-cert-title="Certificate of Excellence — UI UX Internship at Teckkey"
+              >
+                View Certificate
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <!-- Full-size Certificate Lightbox Modal -->
+      <div class="project-modal-backdrop cert-lightbox" id="cert-lightbox" role="dialog" aria-modal="true" aria-labelledby="cert-lightbox-title" hidden>
+        <div class="cert-lightbox-card">
+          <div class="project-modal-header">
+            <h3 class="cert-lightbox-title" id="cert-lightbox-title">Certificate Preview</h3>
+            <button type="button" class="assistant-icon-btn" id="cert-lightbox-close" aria-label="Close certificate preview">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+                <path d="M18 6L6 18M6 6l12 12"></path>
+              </svg>
+            </button>
+          </div>
+          <div class="cert-lightbox-frame">
+            <img id="cert-lightbox-img" src="assets/images/cert-skillup.jpg" alt="Full size certificate preview">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 8. CONTACT ===================== -->
+    <section class="section" id="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-kicker">Get In Touch</p>
+          <h2 class="section-title" id="contact-title">Contact</h2>
+          <p class="section-subtitle">
+            Connect directly through GitHub, LinkedIn, Instagram, Email, or Phone for internships, placements, and AI &amp; Data Science collaborations.
+          </p>
+        </div>
+
+        <div class="contact-cards-grid reveal" aria-label="Direct contact links">
+          <!-- 1. GitHub -->
+          <a
+            href="https://github.com/imayanathan9976-max"
+            class="glass-card channel-card"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Open IMAYANATHAN T GitHub profile in a new tab"
+          >
+            <span class="channel-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor">
+                <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.09 3.29 9.4 7.86 10.92.57.11.79-.25.79-.55 0-.27-.01-1.17-.02-2.12-3.2.69-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.02 1.75 2.68 1.25 3.34.95.1-.74.4-1.25.72-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.16 1.18a10.9 10.9 0 0 1 5.76 0c2.2-1.49 3.16-1.18 3.16-1.18.63 1.58.23 2.75.11 3.04.74.81 1.18 1.83 1.18 3.09 0 4.41-2.69 5.38-5.26 5.67.41.36.78 1.06.78 2.13 0 1.54-.01 2.78-.01 3.16 0 .31.21.67.8.55A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"></path>
+              </svg>
+            </span>
+            <div class="channel-info">
+              <h3>GitHub</h3>
+              <p>imayanathan9976-max</p>
+            </div>
+            <span class="channel-badge" aria-hidden="true">Open Profile</span>
+          </a>
+
+          <!-- 2. LinkedIn -->
+          <a
+            href="https://www.linkedin.com/in/imayanathan-t-a599a42a2?utm_source=share_via&amp;utm_content=profile&amp;utm_medium=member_android"
+            class="glass-card channel-card"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Open IMAYANATHAN T LinkedIn profile in a new tab"
+          >
+            <span class="channel-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor">
+                <path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.36V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.72V1.72C24 .77 23.2 0 22.22 0z"></path>
+              </svg>
+            </span>
+            <div class="channel-info">
+              <h3>LinkedIn</h3>
+              <p>imayanathan-t-a599a42a2</p>
+            </div>
+            <span class="channel-badge" aria-hidden="true">Connect</span>
+          </a>
+
+          <!-- 3. Instagram -->
+          <a
+            href="https://www.instagram.com/mr__imayanathan/profilecard/?igsh=d2NueW5mempndTVh"
+            class="glass-card channel-card"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Open IMAYANATHAN T Instagram profile in a new tab"
+          >
+            <span class="channel-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+              </svg>
+            </span>
+            <div class="channel-info">
+              <h3>Instagram</h3>
+              <p>@mr__imayanathan</p>
+            </div>
+            <span class="channel-badge" aria-hidden="true">Follow</span>
+          </a>
+
+          <!-- 4. Email -->
+          <a
+            href="mailto:imayanathan9976@gmail.com"
+            class="glass-card channel-card"
+            aria-label="Send an email to imayanathan9976@gmail.com"
+          >
+            <span class="channel-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                <path d="M22 6l-10 7L2 6"></path>
+              </svg>
+            </span>
+            <div class="channel-info">
+              <h3>Email</h3>
+              <p>imayanathan9976@gmail.com</p>
+            </div>
+            <span class="channel-badge" aria-hidden="true">Send Mail</span>
+          </a>
+
+          <!-- 5. Phone -->
+          <a
+            href="tel:9976239590"
+            class="glass-card channel-card"
+            aria-label="Call 9976239590"
+          >
+            <span class="channel-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"></path>
+              </svg>
+            </span>
+            <div class="channel-info">
+              <h3>Phone</h3>
+              <p>9976239590</p>
+            </div>
+            <span class="channel-badge" aria-hidden="true">Call Now</span>
+          </a>
+        </div>
+
+        <div class="contact-form-wrap">
+          <form class="glass-card contact-form reveal" id="contact-form" data-delay="1" novalidate>
+            <div class="form-row">
+              <div class="form-field">
+                <label for="contact-name">Name <span class="req" aria-hidden="true">*</span></label>
+                <input
+                  type="text"
+                  id="contact-name"
+                  name="name"
+                  placeholder="Your full name"
+                  autocomplete="name"
+                  required
+                  minlength="2"
+                  aria-describedby="name-error"
+                >
+                <p class="field-error" id="name-error" role="alert"></p>
+              </div>
+
+              <div class="form-field">
+                <label for="contact-email">Email <span class="req" aria-hidden="true">*</span></label>
+                <input
+                  type="email"
+                  id="contact-email"
+                  name="email"
+                  placeholder="you@example.com"
+                  autocomplete="email"
+                  required
+                  aria-describedby="email-error"
+                >
+                <p class="field-error" id="email-error" role="alert"></p>
+              </div>
+            </div>
+
+            <div class="form-field">
+              <label for="contact-subject">Subject <span class="req" aria-hidden="true">*</span></label>
+              <input
+                type="text"
+                id="contact-subject"
+                name="subject"
+                placeholder="Internship inquiry / Project discussion"
+                required
+                minlength="3"
+                aria-describedby="subject-error"
+              >
+              <p class="field-error" id="subject-error" role="alert"></p>
+            </div>
+
+            <div class="form-field">
+              <label for="contact-message">Message <span class="req" aria-hidden="true">*</span></label>
+              <textarea
+                id="contact-message"
+                name="message"
+                rows="5"
+                placeholder="Write your message here..."
+                required
+                minlength="12"
+                aria-describedby="message-error"
+              ></textarea>
+              <p class="field-error" id="message-error" role="alert"></p>
+            </div>
+
+            <div class="form-feedback" id="form-feedback" role="status" aria-live="polite" hidden></div>
+
+            <button type="submit" class="btn btn-primary btn-submit">
+              <span>Validate Message</span>
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="22" y1="2" x2="11" y2="13"></line>
+                <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+              </svg>
+            </button>
+          </form>
+
+          <div class="backend-note contact-form-note">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="10"></circle>
+              <line x1="12" y1="8" x2="12" y2="12"></line>
+              <line x1="12" y1="16" x2="12.01" y2="16"></line>
+            </svg>
+            <p>
+              This form validates inputs in the browser only. To send an instant message right now, use the Email or Phone cards above.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================== 9. FOOTER ===================== -->
+  <footer class="site-footer">
+    <div class="container footer-layout">
+      <div class="footer-brand">
+        <a href="#home" class="brand">
+          <span class="brand-mark" aria-hidden="true">IT</span>
+          <span class="brand-text">IMAYANATHAN T</span>
+        </a>
+        <p class="footer-role">Artificial Intelligence &amp; Data Science Student.</p>
+      </div>
+
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a href="#certifications">Certifications</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="footer-socials" aria-label="Social media and email links">
+        <a
+          href="https://github.com/imayanathan9976-max"
+          class="social-btn"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="IMAYANATHAN T GitHub profile"
+          title="GitHub"
+        >
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+            <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.09 3.29 9.4 7.86 10.92.57.11.79-.25.79-.55 0-.27-.01-1.17-.02-2.12-3.2.69-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.02 1.75 2.68 1.25 3.34.95.1-.74.4-1.25.72-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.16 1.18a10.9 10.9 0 0 1 5.76 0c2.2-1.49 3.16-1.18 3.16-1.18.63 1.58.23 2.75.11 3.04.74.81 1.18 1.83 1.18 3.09 0 4.41-2.69 5.38-5.26 5.67.41.36.78 1.06.78 2.13 0 1.54-.01 2.78-.01 3.16 0 .31.21.67.8.55A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"></path>
+          </svg>
+        </a>
+        <a
+          href="https://www.linkedin.com/in/imayanathan-t-a599a42a2?utm_source=share_via&amp;utm_content=profile&amp;utm_medium=member_android"
+          class="social-btn"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="IMAYANATHAN T LinkedIn profile"
+          title="LinkedIn"
+        >
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+            <path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.36V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.72V1.72C24 .77 23.2 0 22.22 0z"></path>
+          </svg>
+        </a>
+        <a
+          href="https://www.instagram.com/mr__imayanathan/profilecard/?igsh=d2NueW5mempndTVh"
+          class="social-btn"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="IMAYANATHAN T Instagram profile"
+          title="Instagram"
+        >
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+          </svg>
+        </a>
+        <a
+          href="mailto:imayanathan9976@gmail.com"
+          class="social-btn"
+          aria-label="Send email to imayanathan9976@gmail.com"
+          title="Email"
+        >
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+            <path d="M22 6l-10 7L2 6"></path>
+          </svg>
+        </a>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; <span id="current-year">2026</span> IMAYANATHAN T. All rights reserved.</p>
+      <p class="footer-note">Built with HTML5, CSS3, and Vanilla JavaScript.</p>
+    </div>
+  </footer>
+
+  <!-- ===================== BACK TO TOP BUTTON ===================== -->
+  <button type="button" class="back-to-top" id="back-to-top" aria-label="Back to top" title="Back to top">
+    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M12 19V5M5 12l7-7 7 7"></path>
+    </svg>
+  </button>
+
+  <!-- ===================== AI VOICE ASSISTANT ===================== -->
+  <div class="assistant-widget" id="assistant-widget" data-state="idle">
+    <section
+      class="assistant-panel"
+      id="assistant-panel"
+      aria-label="IMAYANATHAN AI ASSISTANT"
+      aria-hidden="true"
+      hidden
+    >
+      <header class="assistant-header">
+        <div class="assistant-identity">
+          <span class="assistant-avatar" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 3l1.9 4.6L18.5 9.5l-4.6 1.9L12 16l-1.9-4.6L5.5 9.5l4.6-1.9L12 3z"></path>
+              <path d="M19 16l.8 2 .2.2 1.8.8-1.8.8-.2.2-.8 2-.8-2-.2-.2-1.8-.8 1.8-.8.2-.2.8-2z"></path>
+            </svg>
+          </span>
+          <div class="assistant-heading-group">
+            <h2 class="assistant-title">IMAYANATHAN AI ASSISTANT</h2>
+            <p class="assistant-subtitle">
+              <span class="assistant-online-dot" aria-hidden="true"></span>
+              <span id="assistant-status">Online · Ready</span>
+            </p>
+          </div>
+        </div>
+
+        <div class="assistant-header-actions">
+          <button
+            type="button"
+            class="assistant-icon-btn"
+            id="assistant-stop-btn"
+            aria-label="Stop speaking"
+            title="Stop speaking"
+            disabled
+          >
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true">
+              <rect x="6" y="6" width="12" height="12" rx="2.5"></rect>
+            </svg>
+          </button>
+
+          <button
+            type="button"
+            class="assistant-icon-btn"
+            id="assistant-mute-btn"
+            aria-label="Mute voice responses"
+            aria-pressed="false"
+            title="Mute or unmute voice responses"
+          >
+            <svg class="voice-icon icon-unmuted" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+              <path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path>
+              <path d="M19.07 4.93a10 10 0 0 1 0 14.14"></path>
+            </svg>
+            <svg class="voice-icon icon-muted" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+              <line x1="23" y1="9" x2="17" y2="15"></line>
+              <line x1="17" y1="9" x2="23" y2="15"></line>
+            </svg>
+          </button>
+
+          <button
+            type="button"
+            class="assistant-icon-btn"
+            id="assistant-close-btn"
+            aria-label="Close assistant chat"
+            title="Close assistant"
+          >
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+              <path d="M18 6L6 18M6 6l12 12"></path>
+            </svg>
+          </button>
+        </div>
+      </header>
+
+      <div class="assistant-messages" id="assistant-messages" role="log" aria-live="polite" aria-label="Conversation history"></div>
+
+      <div class="assistant-listening-bar" id="assistant-listening-bar" hidden>
+        <div class="assistant-proc-spinner" aria-hidden="true"></div>
+        <div class="waveform" aria-hidden="true">
+          <span></span>
+          <span></span>
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+        <p class="listening-text" id="assistant-listening-text">Listening... speak your question</p>
+      </div>
+
+      <div class="assistant-suggestions" id="assistant-suggestions" aria-label="Sample questions">
+        <button type="button" class="suggestion-chip" data-question="Who is Imayanathan?">Who is Imayanathan?</button>
+        <button type="button" class="suggestion-chip" data-question="Tell me about his education.">Education</button>
+        <button type="button" class="suggestion-chip" data-question="What are his technical skills?">Technical skills</button>
+        <button type="button" class="suggestion-chip" data-question="Explain his final-year project.">Final-year project</button>
+        <button type="button" class="suggestion-chip" data-question="What programming languages does he know?">Programming languages</button>
+        <button type="button" class="suggestion-chip" data-question="How can I contact him?">Contact</button>
+      </div>
+
+      <form class="assistant-composer" id="assistant-form" autocomplete="off">
+        <button
+          type="button"
+          class="assistant-mic-btn"
+          id="assistant-mic-btn"
+          aria-label="Start voice input"
+          aria-pressed="false"
+          title="Speak your question"
+        >
+          <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3z"></path>
+            <path d="M19 10v2a7 7 0 0 1-14 0v-2"></path>
+            <line x1="12" y1="19" x2="12" y2="22"></line>
+          </svg>
+        </button>
+
+        <label class="sr-only" for="assistant-input">Ask a question about IMAYANATHAN T</label>
+        <input
+          type="text"
+          id="assistant-input"
+          class="assistant-input"
+          placeholder="Ask or tap the mic..."
+          maxlength="240"
+        >
+
+        <button
+          type="submit"
+          class="assistant-send-btn"
+          id="assistant-send-btn"
+          aria-label="Send message"
+          title="Send message"
+        >
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="22" y1="2" x2="11" y2="13"></line>
+            <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+          </svg>
+        </button>
+      </form>
+
+      <p class="assistant-disclaimer">
+        Uses browser speech APIs and verified portfolio details locally. No external AI API is connected yet.
+      </p>
+    </section>
+
+    <button
+      type="button"
+      class="assistant-orb"
+      id="assistant-toggle"
+      aria-label="Open IMAYANATHAN AI ASSISTANT"
+      aria-expanded="false"
+      aria-controls="assistant-panel"
+      title="Open IMAYANATHAN AI ASSISTANT"
+    >
+      <span class="orb-holo-ring orb-holo-outer" aria-hidden="true"></span>
+      <span class="orb-holo-ring orb-holo-inner" aria-hidden="true"></span>
+      <span class="orb-particles" aria-hidden="true">
+        <span class="orb-particle op-1"></span>
+        <span class="orb-particle op-2"></span>
+        <span class="orb-particle op-3"></span>
+        <span class="orb-particle op-4"></span>
+      </span>
+      <span class="orb-pulse orb-pulse-one" aria-hidden="true"></span>
+      <span class="orb-pulse orb-pulse-two" aria-hidden="true"></span>
+      <span class="orb-core" aria-hidden="true">
+        <span class="orb-wave" aria-hidden="true">
+          <span></span>
+          <span></span>
+          <span></span>
+          <span></span>
+        </span>
+        <svg class="orb-icon icon-mic" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3z"></path>
+          <path d="M19 10v2a7 7 0 0 1-14 0v-2"></path>
+          <line x1="12" y1="19" x2="12" y2="22"></line>
+        </svg>
+        <svg class="orb-icon icon-close" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+          <path d="M18 6L6 18M6 6l12 12"></path>
+        </svg>
+      </span>
+    </button>
+  </div>
+
+  <!-- ===================== NOTIFICATION TOAST ===================== -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden>
+    <span class="toast-dot" aria-hidden="true"></span>
+    <span class="toast-text" id="toast-text"></span>
+    <button type="button" class="toast-close" id="toast-close" aria-label="Dismiss notification">&times;</button>
+  </div>
+</body>
+</html>
